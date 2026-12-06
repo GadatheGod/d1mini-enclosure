@@ -6,6 +6,9 @@ and driven end-to-end by a local LLM over MCP (see
 [Designed by a local LLM](#designed-by-a-local-llm)).
 
 ![layout](d1mini_enclosure.sc)
+<img width="1218" height="705" alt="image" src="https://github.com/user-attachments/assets/da70f2b0-e370-42c9-a1d2-7363d76d0a57" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ce7d8156-79f1-4afb-b29b-b1e768e67285" />
 
 ## Parts
 
