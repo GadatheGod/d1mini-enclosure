@@ -97,7 +97,7 @@ self-tapping pilots for M2 screws, not clearance holes.
 
 ## Designed by a local LLM
 
-This enclosure was designed entirely by **Qwen3.6-35B-A3B** (a 35B-parameter
+This enclosure was designed entirely by **Qwen4-35B-A3B** (a 35B-parameter
 MoE model with 3B active parameters, UD-Q4_K_XL quantization) running
 **locally via llama.cpp** — no cloud inference involved.
 
